@@ -70,6 +70,13 @@
   document.querySelectorAll("[data-link]").forEach((element) => {
     present[element.dataset.link] = showLink(element, element.dataset.link);
   });
+  ["github", "instagram", "snapchat", "x"].forEach((key) => {
+    const card = document.querySelector(`.social-card[data-link="${key}"]`);
+    if (!card || !links[key]) return;
+    const path = new URL(links[key]).pathname.split("/").filter(Boolean);
+    const handle = key === "snapchat" ? path[1] : path[0];
+    if (handle) card.querySelector(".contact-detail").textContent = "@" + handle;
+  });
   if (present.phone || present.whatsapp) {
     $("#phone-card").hidden = false;
     $("#phone-label").textContent =

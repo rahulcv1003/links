@@ -6,7 +6,7 @@ A standalone, responsive personal link page for Rahul C V. It uses static HTML, 
 
 ## Edit the page
 
-Edit [links.js](links.js). It contains GitHub and the other social-profile URLs, email and independently configurable phone/WhatsApp numbers. After making changes, run the following command in the repository root to regenerate the accessible no-JavaScript fallback in index.html:
+Edit [links.js](links.js). It contains GitHub and the other social-profile URLs, email and independently configurable phone/WhatsApp numbers. Account handles are derived from their profile URLs. After making changes, run the following command in the repository root to regenerate the accessible no-JavaScript fallback and downloadable vCard:
 
 node sync-fallback.cjs
 
@@ -17,6 +17,8 @@ node sync-fallback.cjs
 - The phone number is public if published in this open repository. Remove it and the WhatsApp number from the config, and rerun the synchronization script to remove those actions from the current page and its fallback HTML. Old public commits may retain previously published details.
 - All profile actions use safe external navigation; phone and email use the device's normal call and mail handlers.
 - The page's Share button opens native sharing where supported, otherwise copies the link; it shows a selectable address when clipboard access is restricted.
+- Save contact provides a standards-based vCard with the same published phone, email and website. Saving/importing it into an address book depends on the visitor's device and contact app.
+- The desktop QR code encodes the canonical public URL. Regenerate share-qr.svg if the site URL changes.
 
 Open index.html in a browser to preview without a build step. Append `?preview=1` to show unconfigured slots as disabled examples (no example accounts are created).
 
@@ -30,4 +32,4 @@ Open the public page and test the touch and keyboard experience. Verify the Call
 
 ## Design
 
-The platform names are plain text; small self-contained pictographic/typographic marks aid recognition. No affiliation, endorsement or official brand assets are implied.
+The interface uses actual platform logo artwork sourced from [Simple Icons](https://github.com/simple-icons/simple-icons) (GitHub, Instagram, Snapchat, Spotify, X, WhatsApp), [Devicon](https://github.com/devicons/devicon) (LinkedIn), and [SVG Logos](https://github.com/gilbarbara/logos) (Gmail). Logos are embedded locally; they retain their respective brand recognition and are not an endorsement. Trademarks belong to their owners. The static QR matrix was generated using [QR Code Generator for JavaScript](https://github.com/kazuhikoarase/qrcode-generator) under MIT; no generator code or request to a QR service is required at runtime.

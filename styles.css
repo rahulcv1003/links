@@ -20,11 +20,11 @@ button { cursor: pointer; }
 a, button { -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
-.page { width: min(calc(100% - 88px), 1120px); margin: clamp(30px, 5.5vw, 76px) auto 48px; }
+.page { width: min(calc(100% - 88px), 1120px); margin: clamp(28px, 3.8vw, 44px) auto 32px; }
 .profile {
   position: relative; isolation: isolate; overflow: hidden;
   background: var(--dark); color: white; border-radius: 24px;
-  min-height: 245px; padding: clamp(28px, 4.3vw, 56px);
+  min-height: 230px; padding: 32px clamp(28px, 4.3vw, 56px);
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: center;
   box-shadow: 0 8px 25px rgb(17 19 23 / .10);
 }
@@ -49,10 +49,10 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
 .profile :focus-visible { outline-color: #ffd69b; }
 .scan-card {
   margin: 0; display: flex; flex-direction: column; align-items: center;
-  width: 188px; padding: 13px 13px 11px; background: #fefdfb; color: #202226; border-radius: 14px;
+  width: 176px; padding: 11px 11px 10px; background: #fefdfb; color: #202226; border-radius: 14px;
   transform: none; box-shadow: 0 2px 12px rgb(0 0 0 / .22);
 }
-.scan-card img { display:block; width: 148px; height: 148px; }
+.scan-card img { display:block; width: 136px; height: 136px; }
 .scan-card figcaption { margin-top: 5px; text-align: center; font-size: 12px; font-weight: 640; line-height: 1.25; }
 .mobile-qr { display:none; }
 .share-fallback { max-width: 400px; margin-top: 12px; }
@@ -60,8 +60,8 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
 .share-fallback input { width: 100%; border: 1px solid #ddd; border-radius: 6px; padding: 8px; margin-top: 5px; background: #fff; color: var(--ink); }
 .share-status { margin: 8px 0 0; color: #e9e8e5; font-size: 13px; }
 .share-status:empty { display: none; }
-.link-area { margin-top: 34px; }
-.link-section + .link-section { margin-top: 27px; }
+.link-area { margin-top: 26px; }
+.link-section + .link-section { margin-top: 23px; }
 .section-heading { display: flex; align-items: center; gap: 18px; margin: 0 0 13px; }
 .section-heading::after { content: ""; height: 1px; flex: 1; background: var(--line); }
 .link-section h2 { margin: 0; font-size: clamp(1.13rem, 2vw, 1.3rem); letter-spacing: -.032em; font-weight: 720; line-height: 1.25; }
@@ -84,7 +84,7 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
 .link-title { display:block; color:var(--ink); font-weight: 680; font-size: 16px; letter-spacing: -.021em; line-height: 1.3; }
 .contact-detail { display:block; margin-top: 4px; color:var(--muted); font-size:13px; line-height:1.4; overflow-wrap:anywhere; }
 .social-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
-.social-card { min-height: 111px; padding: 18px; display:grid; grid-template-columns: 49px minmax(0,1fr) auto; align-items:center; gap: 13px; }
+.social-card { min-height: 99px; padding: 16px 18px; display:grid; grid-template-columns: 49px minmax(0,1fr) auto; align-items:center; gap: 13px; }
 .brand-icon { display: inline-grid; width: 48px; height: 48px; place-items: center; flex: 0 0 auto; }
 .brand-icon svg { display: block; width: 34px; height: 34px; }
 .brand-phone { color:#202226; }
@@ -118,8 +118,8 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
   .email-card { min-height:84px; }
 }
 @media(max-width: 540px) {
-  .page { width: calc(100% - 28px); margin: 14px auto 24px; }
-  .profile { padding: 25px 21px 22px; border-radius:18px; grid-template-columns: 1fr; gap:0; }
+  .page { width: calc(100% - 28px); margin: 12px auto 16px; }
+  .profile { padding: 20px 21px 10px; border-radius:18px; grid-template-columns: 1fr; gap:0; }
   .profile::before { top:-252px; right:-405px; }
   h1 { font-size: clamp(2.5rem, 10.6vw, 3.6rem); }
   .identity p { margin-top: 6px; font-size:15px; }
@@ -130,11 +130,11 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
   .mobile-qr summary::after { content:'+'; font-size:16px; line-height:1; }
   .mobile-qr[open] summary::after { content:'−'; }
   .mobile-qr img { display:block; margin: 6px auto 0; border-radius:8px; background:white; }
-  .profile-actions { margin-top: 20px; display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .profile-actions { margin-top: 16px; display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
   .share-button, .save-button { min-height:47px; padding:9px 7px; font-size:13px; gap:6px; }
   .profile-actions svg { width:17px; height:17px; }
-  .link-area { margin-top: 24px; }
-  .link-section + .link-section { margin-top: 22px; }
+  .link-area { margin-top: 20px; }
+  .link-section + .link-section { margin-top: 19px; }
   .section-heading { margin-bottom:10px; }
   .contact-list, .social-grid { gap:8px; }
   .phone-card { padding:13px; }
@@ -145,10 +145,10 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
   .contact-action .row-arrow { display:none; }
   .contact-action .brand-icon { width:25px; height:25px; }
   .contact-action .link-title { font-size:14px; }
-  .email-card { min-height:76px; padding:12px; grid-template-columns: 42px minmax(0,1fr) auto; gap:10px; }
+  .email-card { min-height:70px; padding:10px 12px; grid-template-columns: 42px minmax(0,1fr) auto; gap:10px; }
   .email-card .brand-icon { width:40px; height:40px; }
   .brand-gmail svg { width:32px; height:26px; }
-  .social-card { min-height: 108px; padding: 12px; gap: 5px 8px; grid-template-columns:minmax(0,1fr) auto; grid-template-rows:auto auto; align-items: start; }
+  .social-card { min-height: 96px; padding: 10px 12px; gap: 5px 8px; grid-template-columns:minmax(0,1fr) auto; grid-template-rows:auto auto; align-items: start; }
   .social-card .brand-icon { justify-self:start; width:32px; height:32px; }
   .social-card .brand-icon svg { width:27px; height:27px; }
   .social-card .brand-snapchat { border-radius:7px; }
@@ -160,8 +160,7 @@ h1 { font-size: clamp(3rem, 6.1vw, 5.25rem); font-weight: 730; letter-spacing: -
 }
 @media(max-width: 335px) {
   .page { width:calc(100% - 22px); }
-  .profile { padding:20px 15px; }
-  .profile-actions { grid-template-columns:1fr; }
+  .profile { padding:19px 15px 9px; }
   .phone-card { padding:11px; }
   .contact-action { padding:7px 5px; gap:4px; }
   .contact-action .link-title { font-size:13px; }

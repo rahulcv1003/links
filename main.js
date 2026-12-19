@@ -36,7 +36,7 @@
   const whatsappNumber = internationalNumber(config.whatsapp);
   const email = emailAddress(config.email);
   const links = {
-    portfolio: httpsUrl(config.portfolio),
+    github: httpsUrl(config.github, ["github.com"]),
     linkedin: httpsUrl(config.linkedin, ["linkedin.com"]),
     phone: phone ? "tel:" + phone : "",
     whatsapp: whatsappNumber ? "https://wa.me/" + whatsappNumber.slice(1) :
@@ -86,7 +86,7 @@
   if (present.email) $("#email-detail").textContent = email || "Not configured";
   $("#contact-section").hidden = !present.phone && !present.whatsapp && !present.email;
   $("#social-section").hidden =
-    !["linkedin", "instagram", "snapchat", "spotify", "x"].some((key) => present[key]);
+    !["linkedin", "github", "instagram", "snapchat", "spotify", "x"].some((key) => present[key]);
   $("#preview-notice").hidden = !preview;
 
   const shareButton = $("#share-button");

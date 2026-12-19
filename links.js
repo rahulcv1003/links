@@ -1,7 +1,7 @@
 /* Change personal details here. Empty values are never rendered as links. */
 window.SOCIAL_LINKS = Object.freeze({
   siteUrl: "https://rahulcv1003.github.io/links/",
-  portfolio: "https://rahulcv1003.github.io/portfolio/",
+  github: "https://github.com/rahulcv1003",
   linkedin: "https://www.linkedin.com/in/rahul-c-v-63ba8a234/",
   phone: "+919362217317",
   whatsapp: "+919362217317",

@@ -24,14 +24,14 @@ const phone = number(config.phone), whatsapp = number(config.whatsapp);
 const email = String(config.email || "").trim();
 const rows = [
   ["LinkedIn", profile(config.linkedin, ["linkedin.com"])],
+  ["GitHub", profile(config.github, ["github.com"])],
   ["Call", phone ? "tel:" + phone : ""],
   ["WhatsApp", whatsapp ? "https://wa.me/" + whatsapp.slice(1) : profile(config.whatsapp, ["wa.me", "whatsapp.com"])],
   ["Email", /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(email) ? "mailto:" + email : ""],
   ["Instagram", profile(config.instagram, ["instagram.com"])],
   ["Snapchat", profile(config.snapchat, ["snapchat.com"])],
   ["Spotify", profile(config.spotify, ["open.spotify.com", "spotify.link"])],
-  ["X / Twitter", profile(config.x, ["x.com", "twitter.com"])],
-  ["Portfolio", profile(config.portfolio)]
+  ["X / Twitter", profile(config.x, ["x.com", "twitter.com"])]
 ];
 const links = rows.filter(([, url]) => url).map(([name, url]) => {
   return '            <a class="fallback-link" href="' + escapeHtml(url) +

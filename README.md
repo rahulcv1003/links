@@ -6,7 +6,7 @@ A standalone, responsive personal link page for Rahul C V. It uses static HTML, 
 
 ## Edit the page
 
-Edit [links.js](links.js). It contains the portfolio, social-profile URLs, email and independently configurable phone/WhatsApp numbers. After making changes, run the following command in the repository root to regenerate the accessible no-JavaScript fallback in index.html:
+Edit [links.js](links.js). It contains GitHub and the other social-profile URLs, email and independently configurable phone/WhatsApp numbers. After making changes, run the following command in the repository root to regenerate the accessible no-JavaScript fallback in index.html:
 
 node sync-fallback.cjs
 

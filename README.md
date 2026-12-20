@@ -17,7 +17,7 @@ node sync-fallback.cjs
 - The phone number is public if published in this open repository. Remove it and the WhatsApp number from the config, and rerun the synchronization script to remove those actions from the current page and its fallback HTML. Old public commits may retain previously published details.
 - All profile actions use safe external navigation; phone and email use the device's normal call and mail handlers.
 - The page's Share button opens native sharing where supported, otherwise copies the link; it shows a selectable address when clipboard access is restricted.
-- Save contact provides a standards-based vCard with the same published phone, email and website. Saving/importing it into an address book depends on the visitor's device and contact app.
+- Save contact provides a standards-based vCard with the published name, phone and email only. Saving/importing it into an address book depends on the visitor's device and contact app.
 - The desktop QR code encodes the canonical public URL. Regenerate share-qr.svg if the site URL changes.
 
 Open index.html in a browser to preview without a build step. Append `?preview=1` to show unconfigured slots as disabled examples (no example accounts are created).

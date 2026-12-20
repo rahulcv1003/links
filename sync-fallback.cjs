@@ -53,7 +53,6 @@ console.log("Synchronized " + links.length + " fallback links.");
 const vcard = ["BEGIN:VCARD", "VERSION:3.0", "N:;Rahul C V;;;", "FN:Rahul C V"];
 if (phone) vcard.push("TEL;TYPE=CELL:" + phone);
 if (/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(email)) vcard.push("EMAIL;TYPE=INTERNET:" + email);
-if (profile(config.siteUrl)) vcard.push("URL:" + profile(config.siteUrl));
 vcard.push("END:VCARD", "");
 fs.writeFileSync(path.join(__dirname, "rahul-c-v.vcf"), vcard.join("\r\n"));
 console.log("Synchronized downloadable contact card.");
